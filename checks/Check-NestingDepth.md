@@ -1,11 +1,42 @@
 The nesting depth of methods/procedures/if-statements/loop-statements should not exceed the defined maximum nesting depth threshold. Deeply nested code may perform poorly, is difficult to understand and can be difficult to test thoroughly.
 
 ## Noncompliant Code Example
-
-` _if a _isnt _unset _then _for x _over a.fast_elements() _loop _if x _isnt _unset _then _for child _over x.fast_elements() _loop _return child _endloop _endif _endloop _else _return b _endif `
+    
+    
+    _if a _isnt _unset
+    _then
+      _for x _over a.fast_elements()
+      _loop
+        _if x _isnt _unset
+        _then
+          _for child _over x.fast_elements()
+          _loop
+            _return child
+          _endloop
+        _endif
+      _endloop
+    _else
+      _return b
+    _endif
+    
 
 ## Compliant Solution
-
-` _if a _is _unset _then _return b _endif _for x _over a.fast_elements() _loop _if x _is _unset _then _continue _endif _for child _over x.fast_elements() _loop _return child _endloop _endloop `
+    
+    
+    _if a _is _unset _then _return b _endif
+    
+    _for x _over a.fast_elements()
+    _loop
+      _if x _is _unset
+      _then
+        _continue
+      _endif
+    
+      _for child _over x.fast_elements()
+      _loop
+        _return child
+      _endloop
+    _endloop
+    
 
 NOTE: This page is generated. Any changes made to this page through the wiki will be lost in the future.
