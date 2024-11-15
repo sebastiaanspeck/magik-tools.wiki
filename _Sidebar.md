@@ -1,6 +1,6 @@
 # Navigation
 
-* [Home](Home)
-* [Magik Language Server](Magik-Language-Server)
-* [Magik typing](Magik-typing)
-* [Checks Index](Checks-Index)
+## [Home](Home)
+## [Magik Language Server](Magik-Language-Server)
+## [Magik typing](Magik-typing)
+## [Checks Index](Checks-Index)
