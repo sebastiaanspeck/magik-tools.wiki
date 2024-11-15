@@ -7,7 +7,7 @@ To install the Magik Language Server in VSCode you need the following:
 - Java Runtime Environment/Java Development Kit 17 or higher
 - The VSIX from the latest release on the [releases](https://github.com/StevenLooman/magik-tools/releases) page from magik-tools
 - The [sw_type_dumper](https://github.com/StevenLooman/magik-tools/tree/develop/sw_type_dumper) from magik-tools
-
+ 
 ## Installation
 
 We expect that you have a VSCode and Java installation. Java is required for Smallworld itself. You should be able to use the same Java installation for the VSCode extension.

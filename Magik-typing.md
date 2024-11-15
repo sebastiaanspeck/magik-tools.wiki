@@ -27,11 +27,11 @@ _pragma(classify_level=basic,topic=demo)
 ## @slot {sw:integer|sw:float} number_slot An example slot holding a number (integer or float).
 ##
 def_slotted_exemplar(
-  :test_ex,
-  {
+  :test_ex,
+  {
     {:string_slot, ""},
     {:number_slot, 0}
-  })
+  })
 $
 ```
 
@@ -60,7 +60,7 @@ _method test_ex.test_method(param1, _optional param2, _gather rest_params)
   ## Test method.
   ## @param {sw:integer|sw:float} param1 The first parameter, expected to be a number.
   ## @param {sw:char16_vector} param2 An optional parameter, expected to be a string. This can be unset as well!
-  ## @param {sw:symbol} rest_params All other parameters, which are gathered as a `sw:simple_vector`.
+  ## @param {sw:simple_vector<sw:symbol>} rest_params All other parameters, which are gathered as a `sw:simple_vector`.
   ## @return {sw:integer} Number of rest_params.
   ## @return {sw:integer} The length of the param2.
   _self.call_me(param1)
