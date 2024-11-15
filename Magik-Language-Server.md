@@ -3,11 +3,12 @@
 ## Requirements
 
 To install the Magik Language Server in VSCode you need the following:
-- VSCode 1.59.0 or higher
-- Java Runtime Environment/Java Development Kit 17 or higher
-- The VSIX from the latest release on the [releases](https://github.com/StevenLooman/magik-tools/releases) page from magik-tools
-- The [sw_type_dumper](https://github.com/StevenLooman/magik-tools/tree/develop/sw_type_dumper) from magik-tools
- 
+
+*   VSCode 1.59.0 or higher
+*   Java Runtime Environment/Java Development Kit 17 or higher
+*   The VSIX from the latest release on the [releases](https://github.com/StevenLooman/magik-tools/releases) page from magik-tools
+*   The [sw\_type\_dumper](https://github.com/StevenLooman/magik-tools/tree/develop/sw_type_dumper) from magik-tools
+
 ## Installation
 
 We expect that you have a VSCode and Java installation. Java is required for Smallworld itself. You should be able to use the same Java installation for the VSCode extension.
@@ -22,9 +23,9 @@ Note that you can see the logging of the Magik language server in the (lower) `O
 
 Although the extension now "knows" your Magik sources (i.e., it has indexed the sources to find exemplar definitions, methods, etc), it does not know about the Smallworld product(s) itself. Go to the VSCode Settings again (`Ctrl` + `,`), and search for setting `magik.productDirs`. Here, add the paths to you Smallworld products. For example, adding paths to the `core`, `sw_core`, and `design_manager` products:
 
-- `/opt/smallworld-5.3.4/core`
-- `/opt/smallworld-5.3.4/core/sw_core`
-- `/opt/smallworld-5.3.4/design_manager`
+*   `/opt/smallworld-5.3.4/core`
+*   `/opt/smallworld-5.3.4/core/sw_core`
+*   `/opt/smallworld-5.3.4/design_manager`
 
 The path to your Smallworld installation will most likely differ, update the paths accordingly.
 
@@ -32,10 +33,9 @@ A restart might be required to notify the Magik language server of these new pro
 
 Finally, to be able to start a Smallworld session from VSCode, be sure to set the following settings:
 
-- `magik.aliases`: Path to your gis_aliases file.
-- `magik.environment`: Path to your environment/enviroment.bat/environment.cmd file.
-- `magik.smallworldGis`: Path to your Smallworld/core installation.
-
+*   `magik.aliases`: Path to your gis\_aliases file.
+*   `magik.environment`: Path to your environment/enviroment.bat/environment.cmd file.
+*   `magik.smallworldGis`: Path to your Smallworld/core installation.
 
 ### Dumping Smallworld types from a base/swaf session
 
@@ -49,7 +49,6 @@ Now restart VSCode. The logging should indicate the `.jsonl` file is being read.
 
 The extension is now installed, has access to your sources, and knows about the Smallworld product(s) you are ready to go.
 
-
 # Example use Magik language server on VSCode
 
 ## Starting a Smallworld session
@@ -58,37 +57,35 @@ When the extension is installed properly, you should be able to start a Smallwor
 
 After running this task, a session should be opened in a new Terminal, usually at the bottom of your screen.
 
-
 ## Editing magik files
 
 If you come from emacs, regulair development will most likely be a bit different than you are accustomed to. For example, there is not method finder you are using directly. Instead, you can use auto-complete (inline in the editor), search for symbols (`Ctrl` + `T`), and use hover to see exemplar/method documentation.
 
 As an example, create a new file called `demo.magik`. In this file, add the following snippet:
-```
-#% text_encoding = iso8859_1
-_package user
 
-_pragma(classify_level=basic,topic=demo)
-def_slotted_exemplar(
-	:demo_exemplar,
-	{
-		{:slot_1, _unset},
-		{:slot_2, _unset}
-	})
-$
+    #% text_encoding = iso8859_1
+    _package user
 
-_pragma(classify_level=basic,topic=demo)
-_method demo_exemplar.demo_method(param1, _optional param2)
-	## Demo method.
-	## @param {sw:integer} param1 Example parameter 1.
-	## @param {sw:float} param2 Example parameter 2. Note that this can be optional.
-	write("This is the demo method. The first parameter has value: ", param1)
-_endmethod
-$
+    _pragma(classify_level=basic,topic=demo)
+    def_slotted_exemplar(
+    	:demo_exemplar,
+    	{
+    		{:slot_1, _unset},
+    		{:slot_2, _unset}
+    	})
+    $
 
-demo_exemplar.demo_method(10, 20)
-$
-```
+    _pragma(classify_level=basic,topic=demo)
+    _method demo_exemplar.demo_method(param1, _optional param2)
+    	## Demo method.
+    	## @param {sw:integer} param1 Example parameter 1.
+    	## @param {sw:float} param2 Example parameter 2. Note that this can be optional.
+    	write("This is the demo method. The first parameter has value: ", param1)
+    _endmethod
+    $
+
+    demo_exemplar.demo_method(10, 20)
+    $
 
 Save the file and press (`F4` - `b`) to transmit it to the running Smallworld session. From your terminal session - assuming it was started with a CLI - you should now see the message:
 
@@ -97,14 +94,12 @@ Save the file and press (`F4` - `b`) to transmit it to the running Smallworld se
 The file contents should be syntax highlighted, including parts of the method comment/doc.
 
 After the `write()` statement, on a new line, in the method, add a new line and write:
-```
-param1.
-```
+
+    param1.
 
 This should open the auto-complete functionality of VSCode. If not, press (`Ctrl` + `Space`) while your cursor is placed after the `.` of the line. If all went well, you should see a list of methods `param1` understands. The language server can infer this from the fact that the method doc contains the line describing the parameter `param1` and its type.
 
 If you auto-complete the methods for `param2`, it will understand that it can be either a `sw:float` or `sw:unset`, given that it is optional.
-
 
 # Interacting with the Smallworld session
 
@@ -115,7 +110,6 @@ Note that - unlike emacs - functionality such as recalling commands is not suppo
 To work around this, it is adviced to start using unit tests using the [munit](https://github.com/OpenSmallworld/munit/) product. The extension provides test-integration from VSCode, making it easy to run tests from VSCode. Be sure to transmit the any changes to the Smallworld session before running the tests however.
 
 Another tip is to create a new magik file and write your command in there, separated by a single `$`-character on a line. Then transmit the commands using (`F4` - `enter`). This way you can quickly go the previous commands and also have a (saved) history of your commands.
-
 
 # Other
 

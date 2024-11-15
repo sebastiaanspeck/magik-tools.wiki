@@ -1,8 +1,6 @@
 Exemplars and methods are often given some form of in-line documentation (right?!), like a method header where you describe what it does, what it returns and describes the parameters. Although a person can understand this kind of documentation, it is often incomplete, ambigiuous, missing completely, outdated, or simply wrong. Also, a program cannot understand/interpret this.
 
-When a project becomes larger, this kind of documentation is mandatory, or else the project will become unmaintainable. It is impossible for a person to hold every exemplar/slot/method/… in their head. When the documentation is too shallow, or 
-
-
+When a project becomes larger, this kind of documentation is mandatory, or else the project will become unmaintainable. It is impossible for a person to hold every exemplar/slot/method/… in their head. When the documentation is too shallow, or
 
 # Magik Typing
 
@@ -49,7 +47,6 @@ _endmethod
 
 However, when validating the code, an error will be raised that type `sw:integer` is assigned to a slot which should hold a `sw:char16_vector`.
 
-
 ### Methods
 
 A method can be annotated as follows:
@@ -76,7 +73,7 @@ Finally, the last parameter, `rest_params`, are expected to be of type `sw:symbo
 
 The methods returns two values, both of `sw:integer` in this case.
 
-### _param()
+### \_param()
 
 Given the dynamic nature of Magik, one can write a method which simply returns the given parameter. For example, the method `sw:unset.default(default)` returns the value of the `default` parameter. An example implementation would be:
 
@@ -92,7 +89,6 @@ _endmethod
 This specifies that the parameter `default` is of type `sw:object`. Every object in Magik inherits `sw:object`, thus every value is valid.
 
 The returned type is copied from the referenced parameter (`default`). A construct like this allows magik-tools to properly reason as one expects in Magik.
-
 
 ### Procedures
 
@@ -111,7 +107,6 @@ _global test_proc << _proc(param1, _optional param2, _gather rest_params)
 _endproc
 ```
 
-
 ### Globals
 
 Globals can be defined using inline comments as well. Example:
@@ -123,22 +118,22 @@ _global user:!test_gobal! << 10.0
 
 Note that in case of simple values, the language server is able to determine the type of the global itself and no inline documentation is needed.
 
-
 ### Type database
 
 Usually one does not have access to the Smallworld sources and/or are not able to change existing files. Thus, the inline documentation cannot be edited and the language server will now know about the parameters types and returned types. In this case, you can create a type database. This is a `.jsonl` file containing a json document on each line. The database can contain information about:
 
-- products
-- modules
-- packages
-- types (exemplars)
-- globals
-- methods
-- procedures
-- conditions
-- binary operators
+*   products
+*   modules
+*   packages
+*   types (exemplars)
+*   globals
+*   methods
+*   procedures
+*   conditions
+*   binary operators
 
 A few example entries:
+
 ```json
 // products
 {"name":"sw_core","version":"5.3.4.0","version_comment":null,"parent":null,"usages":[],"instruction":"product"}
@@ -186,7 +181,6 @@ _block
 _endblock
 ```
 
-
 ## Reasoning
 
 Now that we can specify the types of slots and methods, we can use software to reason about the our software.
@@ -211,6 +205,7 @@ _endblock
 As shown, variables are assigned types, which are then reasoned with.
 
 Next to assignments, the reasoner also is able to reason about method invocations and the returned values. The returned types of the methods are either recorded through the inline method documentation, such as the next listing, or via a type database.
+
 ```magik
 _pragma(classify_level=basic,topic=demo)
 _method test_ex.test_method(param1)
@@ -276,7 +271,6 @@ _endmethod
 
 In this case the type of `num` inside the if-block is `sw:integer`. After this block, the reasoner knows that the type of `num` must be `sw:unset`.
 
-
 ### Overriding types
 
 Sometimes a method is unknown to the reasoner, or perhaps the reasoner might not be able to "understand" something. In this case you can override the (returned) type using an inline comment. For example:
@@ -291,6 +285,7 @@ _endblock
 The reasoner now uses the type from the inline comment, `sw:integer`, for the variable `x`.
 
 Loops can use the `# iter-type: ...` inline comment. For example:
+
 ```magik
 _for element _over {1,2,3}.fast_elements()  # iter-type: sw:integer
 _loop

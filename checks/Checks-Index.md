@@ -34,6 +34,8 @@ Checks available:
 
 [[MethodLineCount|Check-MethodLineCount]]
 
+[[NestingDepth|Check-NestingDepth]]
+
 [[NoSelfUse|Check-NoSelfUse]]
 
 [[NoStatementAfterBodyExit|Check-NoStatementAfterBodyExit]]
