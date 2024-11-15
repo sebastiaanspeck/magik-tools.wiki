@@ -1,5 +1,4 @@
 # Navigation
-
 ## [Home](Home)
 ## [Magik Language Server](Magik-Language-Server)
 ## [Magik typing](Magik-typing)
