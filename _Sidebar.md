@@ -7,3 +7,5 @@
 ### [Magik typing](Magik-typing)
 
 ### [Checks Index](Checks-Index)
+
+### [Checks Options](Checks-Options)
