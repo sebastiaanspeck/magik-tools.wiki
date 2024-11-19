@@ -10,4 +10,5 @@ Import missing definition.
     _endmethod
     
 
-NOTE: This page is generated. Any changes made to this page through the wiki will be lost in the future.
+> [!NOTE]
+> This page is generated. Any changes made to this page through the wiki will be lost in the future.

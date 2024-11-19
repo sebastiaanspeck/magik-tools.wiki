@@ -5,8 +5,8 @@
 | [CommentedCode](Check-CommentedCode) | commented-code.min-lines | 3 | Minimum number of commented lines |
 | [ExemplarSlotCount](Check-ExemplarSlotCount) | exemplar-slot-count.max-slot-count | 10 | Maximum number of slots for an exemplar |
 | [FileMethodCount](Check-FileMethodCount) | file-method-count.max-method-count | 10 | Maximum number of methods in file |
-| [ForbiddenCall](Check-ForbiddenCall) | forbidden-call.forbidden-calls | show(),  sw:show(),  print(),  sw:print(),  debug_print(),  sw:debug_print(),  .sys!perform(),  .sys!perform_iter(),  .sys!slot(),  .sys!slot()<<,  .sys!slot()^<< | List of forbidden calls, separated by ',' |
-| [ForbiddenGlobalUsage](Check-ForbiddenGlobalUsage) | forbidden-global-usage.forbidden-globals | !current_grs!,  sw:!current_grs! | List of forbidden globals, separated by ',' |
+| [ForbiddenCall](Check-ForbiddenCall) | forbidden-call.forbidden-calls | show(),  sw:show(),  print(),  sw:print(),  debug\_print(),  sw:debug\_print(),  .sys!perform(),  .sys!perform\_iter(),  .sys!slot(),  .sys!slot()<<,  .sys!slot()^<< | List of forbidden calls, separated by ',' |
+| [ForbiddenGlobalUsage](Check-ForbiddenGlobalUsage) | forbidden-global-usage.forbidden-globals | !current\_grs!,  sw:!current\_grs! | List of forbidden globals, separated by ',' |
 | [ForbiddenInheritance](Check-ForbiddenInheritance) | forbidden-inheritance.forbidden-parents |  | Forbidden parents to inherit from, separated by ',' |
 | [Formatting](Check-Formatting) | formatting.indent-character | tab | The character used for indentation (tab/space) |
 | [Formatting](Check-Formatting) | formatting.tab-width | 8 | The width of a tab character |
@@ -27,7 +27,7 @@
 | [VariableNaming](Check-VariableNaming) | variable-naming.min-length | 3 | Minimum number of characters for a variable name |
 | [VariableNaming](Check-VariableNaming) | variable-naming.max-length | 32 | Maximum number of characters for a variable name |
 | [VariableNaming](Check-VariableNaming) | variable-naming.whitelist | x,  y,  z | Whitelist of variable names to allow/ignore, separated by ',' |
-| [WarnedCall](Check-WarnedCall) | warned-call.warned-calls | write(),  sw:write(),  remex(),  sw:remex(),  remove_exemplar(),  sw:remove_exemplar() | List of Warned calls, separated by ',' |
+| [WarnedCall](Check-WarnedCall) | warned-call.warned-calls | write(),  sw:write(),  remex(),  sw:remex(),  remove\_exemplar(),  sw:remove\_exemplar() | List of Warned calls, separated by ',' |
 
-> [!NOTE]
+> \[!NOTE]
 > This page is generated. Any changes made to this page through the wiki will be lost in the future.

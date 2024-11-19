@@ -12,4 +12,5 @@ Distance between a variable declaration and its first usage.
     show(a)                   # distance to a is 6
     
 
-NOTE: This page is generated. Any changes made to this page through the wiki will be lost in the future.
+> [!NOTE]
+> This page is generated. Any changes made to this page through the wiki will be lost in the future.

@@ -12,4 +12,5 @@ Method is missing documentation.
 
 Note that parameters must occur in uppercase in the method documentation.
 
-NOTE: This page is generated. Any changes made to this page through the wiki will be lost in the future.
+> [!NOTE]
+> This page is generated. Any changes made to this page through the wiki will be lost in the future.

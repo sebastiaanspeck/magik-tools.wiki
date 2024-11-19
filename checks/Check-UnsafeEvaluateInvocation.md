@@ -20,4 +20,5 @@ If you need to serialize/deserialize data, you should use the XML (See `sw:seria
 
 In case there is no other option than to evaluate input, the method `sandboxed_evaluate()` should be used instead.
 
-NOTE: This page is generated. Any changes made to this page through the wiki will be lost in the future.
+> [!NOTE]
+> This page is generated. Any changes made to this page through the wiki will be lost in the future.
