@@ -1,6 +1,6 @@
-Statements after a body-exit statement (_return, >>, _leave, _continue) are never executed.
+Statements after a body-exit statement (`_return`, `>>`, `_leave`, `_continue`) are never executed.
 
-## Noncompliant Code Example
+## Non-compliant Code Example
     
     
     _method a.b
@@ -9,5 +9,4 @@ Statements after a body-exit statement (_return, >>, _leave, _continue) are neve
     _endmethod
     
 
-> [!NOTE]
-> This page is generated. Any changes made to this page through the wiki will be lost in the future.
+NOTE: This page is generated. Any changes made to this page through the wiki will be lost in the future.

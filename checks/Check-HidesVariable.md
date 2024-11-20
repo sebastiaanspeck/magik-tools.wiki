@@ -1,6 +1,6 @@
 Variable definition hides another variable with the same name.
 
-## Noncompliant Code Example
+## Non-compliant Code Example
     
     
     _local x << 10
@@ -11,5 +11,4 @@ Variable definition hides another variable with the same name.
     _endloop
     
 
-> [!NOTE]
-> This page is generated. Any changes made to this page through the wiki will be lost in the future.
+NOTE: This page is generated. Any changes made to this page through the wiki will be lost in the future.

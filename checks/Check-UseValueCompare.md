@@ -1,16 +1,15 @@
-Compare strings and bignums with the equality-operators, instead of the _is/_isnt operators.
+Compare strings and bignums with the equality-operators, instead of the `_is`/`_isnt` operators.
 
-## Noncompliant Code Example
+## Non-compliant Code Example
     
     
     a _is "test"
     
 
-## Compliant Solution
+## Compliant Code Example
     
     
     a = "test"
     
 
-> [!NOTE]
-> This page is generated. Any changes made to this page through the wiki will be lost in the future.
+NOTE: This page is generated. Any changes made to this page through the wiki will be lost in the future.

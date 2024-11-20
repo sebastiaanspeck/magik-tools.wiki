@@ -1,6 +1,8 @@
-The nesting depth of methods/procedures/if-statements/loop-statements should not exceed the defined maximum nesting depth threshold. Deeply nested code may perform poorly, is difficult to understand and can be difficult to test thoroughly.
+The nesting depth of methods/procedures/if-statements/loop-statements should not exceed the defined maximum nesting depth threshold.
 
-## Noncompliant Code Example
+Deeply nested code may perform poorly, is difficult to understand and can be difficult to test thoroughly.
+
+## Non-compliant Code Example
     
     
     _if a _isnt _unset
@@ -20,7 +22,7 @@ The nesting depth of methods/procedures/if-statements/loop-statements should not
     _endif
     
 
-## Compliant Solution
+## Compliant Code Example
     
     
     _if a _is _unset _then _return b _endif
@@ -39,5 +41,4 @@ The nesting depth of methods/procedures/if-statements/loop-statements should not
     _endloop
     
 
-> [!NOTE]
-> This page is generated. Any changes made to this page through the wiki will be lost in the future.
+NOTE: This page is generated. Any changes made to this page through the wiki will be lost in the future.

@@ -1,10 +1,9 @@
 Forbidden call.
 
-## Noncompliant Code Example
+## Non-compliant Code Example
     
     
     print(variable)
     
 
-> [!NOTE]
-> This page is generated. Any changes made to this page through the wiki will be lost in the future.
+NOTE: This page is generated. Any changes made to this page through the wiki will be lost in the future.

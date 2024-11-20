@@ -1,6 +1,6 @@
 Improve formatting.
 
-## Noncompliant Code Example
+## Non-compliant Code Example
     
     
     {1   ,2}
@@ -12,5 +12,4 @@ Improve formatting.
     {1, 2}
     
 
-> [!NOTE]
-> This page is generated. Any changes made to this page through the wiki will be lost in the future.
+NOTE: This page is generated. Any changes made to this page through the wiki will be lost in the future.

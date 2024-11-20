@@ -1,6 +1,6 @@
 Methods/Procedures should not have too many parameters.
 
-## Noncompliant Code Example
+## Non-compliant Code Example
     
     
     _method object.example(p1, p2, p3, p4, p5, p6, p7)
@@ -12,5 +12,4 @@ Methods/Procedures should not have too many parameters.
     _endproc
     
 
-> [!NOTE]
-> This page is generated. Any changes made to this page through the wiki will be lost in the future.
+NOTE: This page is generated. Any changes made to this page through the wiki will be lost in the future.

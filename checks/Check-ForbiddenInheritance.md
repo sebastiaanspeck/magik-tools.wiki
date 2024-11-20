@@ -6,7 +6,7 @@ Software can be structured in such a way that product A provides the base softwa
 
 Please do note that it might be required to add both the `sw` and `user` packages, as the actual reference will be resolved at compile time. The check cannot determine the current state of the session. To be exact, it is recommended that you specify the parent through the global reference, i.e., `@sw:rwo_record`
 
-## Noncompliant Code Example
+## Non-compliant Code Example
 
 A non-compliant code exemplar can be as follows, when it is forbidden to inherit from `sw:rwo_record`.
     
@@ -17,5 +17,4 @@ A non-compliant code exemplar can be as follows, when it is forbidden to inherit
         :rwo_record)
     
 
-> [!NOTE]
-> This page is generated. Any changes made to this page through the wiki will be lost in the future.
+NOTE: This page is generated. Any changes made to this page through the wiki will be lost in the future.
