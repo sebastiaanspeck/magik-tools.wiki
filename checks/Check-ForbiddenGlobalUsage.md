@@ -6,4 +6,9 @@ Forbidden usage of global.
     _dynamic !current_grs! << grs
     
 
-NOTE: This page is generated. Any changes made to this page through the wiki will be lost in the future.
+| Option | Default value | Description |
+|--------|---------------|-------------|
+| forbidden-global-usage.forbidden-globals | !current_grs!,  sw:!current_grs! | List of forbidden globals, separated by ',' |
+
+> [!NOTE]
+> This page is generated. Any changes made to this page through the wiki will be lost in the future.

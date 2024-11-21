@@ -12,4 +12,5 @@ Use the method `empty?`, instead of checking for size equals to 0. The method `e
     a.empty?
     
 
-NOTE: This page is generated. Any changes made to this page through the wiki will be lost in the future.
+> [!NOTE]
+> This page is generated. Any changes made to this page through the wiki will be lost in the future.

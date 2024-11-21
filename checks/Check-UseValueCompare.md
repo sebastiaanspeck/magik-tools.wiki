@@ -12,4 +12,5 @@ Compare strings and bignums with the equality-operators, instead of the `_is`/`_
     a = "test"
     
 
-NOTE: This page is generated. Any changes made to this page through the wiki will be lost in the future.
+> [!NOTE]
+> This page is generated. Any changes made to this page through the wiki will be lost in the future.

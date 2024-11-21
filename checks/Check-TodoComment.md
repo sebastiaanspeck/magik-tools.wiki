@@ -9,4 +9,9 @@ XXX/TODO/FIXME comments should be resolved.
     _endif
     
 
-NOTE: This page is generated. Any changes made to this page through the wiki will be lost in the future.
+| Option | Default value | Description |
+|--------|---------------|-------------|
+| todo-comment.forbidden-comment-words | TODO,  FIXME,  HACK,  NOTE,  TEMP,  XXX | List of forbidden words, separated by ',', case sensitive |
+
+> [!NOTE]
+> This page is generated. Any changes made to this page through the wiki will be lost in the future.

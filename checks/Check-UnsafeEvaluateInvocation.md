@@ -22,7 +22,7 @@ If you need to serialize/deserialize data, you should use the XML (See `sw:seria
 
 In case there is no other option than to evaluate input, the method `sandboxed_evaluate()` should be used instead, which is available since Smallworld 5.2.10.
 
-This evaluates the expression within a sandbox that does not allow access to global values. This eliminates the possibility of accessing session state or variables
+This evaluates the expression within a sandbox that does not allow access to global values. This eliminates the possibility of accessing session state or variables.
 
 ## Compliant Code Examples
     
@@ -32,4 +32,5 @@ This evaluates the expression within a sandbox that does not allow access to glo
     write_string(%{, "'hello'", %}).sandboxed_evaluate()
     
 
-NOTE: This page is generated. Any changes made to this page through the wiki will be lost in the future.
+> [!NOTE]
+> This page is generated. Any changes made to this page through the wiki will be lost in the future.

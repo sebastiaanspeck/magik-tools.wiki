@@ -1,3 +1,8 @@
 Method/procedure contains too many variables.
 
-NOTE: This page is generated. Any changes made to this page through the wiki will be lost in the future.
+| Option | Default value | Description |
+|--------|---------------|-------------|
+| variable-count.max-variable-count | 8 | Maximum number of variables in method |
+
+> [!NOTE]
+> This page is generated. Any changes made to this page through the wiki will be lost in the future.

@@ -8,4 +8,9 @@ Warned call.
     remove_exemplar(:exemplar)
     
 
-NOTE: This page is generated. Any changes made to this page through the wiki will be lost in the future.
+| Option | Default value | Description |
+|--------|---------------|-------------|
+| warned-call.warned-calls | write(),  sw:write(),  remex(),  sw:remex(),  remove_exemplar(),  sw:remove_exemplar() | List of Warned calls, separated by ',' |
+
+> [!NOTE]
+> This page is generated. Any changes made to this page through the wiki will be lost in the future.

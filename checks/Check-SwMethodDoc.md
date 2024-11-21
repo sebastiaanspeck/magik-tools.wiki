@@ -22,4 +22,9 @@ Method is missing documentation.
 
 Note that parameters must occur in uppercase in the method documentation.
 
-NOTE: This page is generated. Any changes made to this page through the wiki will be lost in the future.
+| Option | Default value | Description |
+|--------|---------------|-------------|
+| sw-method-doc.allow-blank-method-doc | false | Allow blank method doc |
+
+> [!NOTE]
+> This page is generated. Any changes made to this page through the wiki will be lost in the future.

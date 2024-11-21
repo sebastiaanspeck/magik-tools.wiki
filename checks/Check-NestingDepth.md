@@ -41,4 +41,10 @@ Deeply nested code may perform poorly, is difficult to understand and can be dif
     _endloop
     
 
-NOTE: This page is generated. Any changes made to this page through the wiki will be lost in the future.
+| Option | Default value | Description |
+|--------|---------------|-------------|
+| nesting-depth.max-nesting-depth | 3 | Maximum nesting depth |
+| nesting-depth.count-early-return-as-nesting-depth | true | Count early return as nesting depth |
+
+> [!NOTE]
+> This page is generated. Any changes made to this page through the wiki will be lost in the future.
