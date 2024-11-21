@@ -5,6 +5,7 @@ Forbidden usage of global.
     
     _dynamic !current_grs! << grs
     
+## Options
 
 | Option | Default value | Description |
 |--------|---------------|-------------|

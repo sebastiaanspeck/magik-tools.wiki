@@ -1,4 +1,5 @@
 Method/procedure is too long.
+## Options
 
 | Option | Default value | Description |
 |--------|---------------|-------------|

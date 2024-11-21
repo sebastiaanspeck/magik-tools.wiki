@@ -1,6 +1,7 @@
 Files should not contain too many metods.
 
 Too many methods in a file is an indication that the unit is too complex. Consider breaking up the unit.
+## Options
 
 | Option | Default value | Description |
 |--------|---------------|-------------|

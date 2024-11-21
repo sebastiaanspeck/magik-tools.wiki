@@ -1,4 +1,5 @@
 Method/procedure contains too many variables.
+## Options
 
 | Option | Default value | Description |
 |--------|---------------|-------------|

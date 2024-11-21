@@ -5,6 +5,7 @@ Forbidden call.
     
     print(variable)
     
+## Options
 
 | Option | Default value | Description |
 |--------|---------------|-------------|

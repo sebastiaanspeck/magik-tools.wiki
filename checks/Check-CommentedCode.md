@@ -1,4 +1,5 @@
 Commented code should be removed.
+## Options
 
 | Option | Default value | Description |
 |--------|---------------|-------------|

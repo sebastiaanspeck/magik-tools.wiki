@@ -7,6 +7,7 @@ Warned call.
     remex(:exemplar)
     remove_exemplar(:exemplar)
     
+## Options
 
 | Option | Default value | Description |
 |--------|---------------|-------------|

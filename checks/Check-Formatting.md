@@ -11,6 +11,7 @@ Improve formatting.
     
     {1, 2}
     
+## Options
 
 | Option | Default value | Description |
 |--------|---------------|-------------|

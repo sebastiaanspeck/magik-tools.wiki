@@ -15,6 +15,7 @@ Give variable a proper descriptive name, consisting of a least 3 characters and 
     _local index << 1
     _local total << 1
     
+## Options
 
 | Option | Default value | Description |
 |--------|---------------|-------------|

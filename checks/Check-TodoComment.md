@@ -8,6 +8,7 @@ XXX/TODO/FIXME comments should be resolved.
       _return b
     _endif
     
+## Options
 
 | Option | Default value | Description |
 |--------|---------------|-------------|

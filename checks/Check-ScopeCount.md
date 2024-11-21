@@ -1,4 +1,5 @@
 The number of variables in scope is too high.
+## Options
 
 | Option | Default value | Description |
 |--------|---------------|-------------|
