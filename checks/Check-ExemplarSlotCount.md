@@ -2,6 +2,7 @@
 # `exemplar-slot-count` - Exemplars should not have too many slots
 
 Too many slots is an indication that an exemplar is having multiple responsibilities while it should have a single responsibility.
+## Options
 
 ## Options
 
