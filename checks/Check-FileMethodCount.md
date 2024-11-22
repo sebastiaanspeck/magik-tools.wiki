@@ -2,6 +2,7 @@
 # `file-method-count` - Files should not contain too many methods
 
 Too many methods in a file is an indication that the unit is too complex. Consider breaking up the unit.
+## Options
 
 ## Options
 

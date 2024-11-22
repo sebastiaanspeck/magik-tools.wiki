@@ -20,6 +20,7 @@
     
 
 Note that parameters must occur in uppercase in the method documentation.
+## Options
 
 ## Options
 
