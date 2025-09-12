@@ -90,6 +90,46 @@ This specifies that the parameter `default` is of type `sw:object`. Every object
 
 The returned type is copied from the referenced parameter (`default`). A construct like this allows magik-tools to properly reason as one expects in Magik.
 
+## _self
+
+The use of `_self` should be preferred over the use of the type (exemplar) itself.
+
+Using the following snippet as an example:
+```magik
+_method test_ex.new()
+  ## @return {_self}
+  >> _clone.init()
+_endmethod
+$
+
+_private _method test_ex.init()
+  ## @return {_self}
+  >> _self
+_endmethod
+$
+```
+
+It usually is better to use the `_self` type when possible. In case `child_ex` is another exemplar which inherits from `test_ex`, but provides no `new()`/`init()` method itself, typing will still be correct. The `_self` type is substituted with the type the method is invoked on.
+
+I.e., using the following snippet, continuing from the previous snippet:
+
+```magik
+def_slotted_exemplar(:child_ex, {}, :test_ex)
+$
+
+_block
+  _local var << child_ex.new()
+  show(var)
+_endblock
+$
+```
+
+In this case the reasoner sees `child_ex` as the type a method is invoked on, and the method invocation `new()`, which returns `_self`. Because it is called on `child_ex`, `_self` is substituted with `child_ex`, and assigns that type to variable `var`.
+
+If one would have specified that the method `new()` returns type `test_ex`, then the reasoner would reason the variable `var` is of type `test_ex`, as that is what the method `new()` is specified to return. In this case the actual type of variable `var` should of course be `child_ex`.
+
+Given the elaborate use of inheritance in Smallworld, specifying a returned type of `_self` is often needed. Take for example `set.new()`, the `new()` method is defined on the exemplar `sw:hash_helper`. This same method is used for `equality_set`, and `hash_table` (and surely other exemplars which inherit `sw:hash_helper` as well.) If one would return the type `sw:hash_helper`, the reasoner would miss the methods defined on `set` (or `equality_set`, or `hash_table`) in any subsequent use of the variable.
+
 ### Procedures
 
 Procedures are comparable to methods. An example procedure:
