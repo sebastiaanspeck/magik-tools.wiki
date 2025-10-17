@@ -90,11 +90,12 @@ This specifies that the parameter `default` is of type `sw:object`. Every object
 
 The returned type is copied from the referenced parameter (`default`). A construct like this allows magik-tools to properly reason as one expects in Magik.
 
-## _self
+## \_self
 
 The use of `_self` should be preferred over the use of the type (exemplar) itself.
 
 Using the following snippet as an example:
+
 ```magik
 _method test_ex.new()
   ## @return {_self}
