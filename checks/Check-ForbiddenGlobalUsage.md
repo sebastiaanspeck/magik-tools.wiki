@@ -1,10 +1,11 @@
-Forbidden usage of global.
+<!-- markdownlint-disable MD013 MD024 -->
+# `forbidden-global-usage` - Forbidden usage of global
 
 ## Non-compliant Code Example
-    
-    
+
     _dynamic !current_grs! << grs
     
+
 ## Options
 
 | Option | Default value | Description |

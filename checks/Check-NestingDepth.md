@@ -1,10 +1,10 @@
-The nesting depth of methods/procedures/if-statements/loop-statements should not exceed the defined maximum nesting depth threshold.
+<!-- markdownlint-disable MD013 MD024 -->
+# `nesting-depth` - The nesting depth of methods/procedures/if-statements/loop-statements should not exceed the defined maximum nesting depth threshold
 
 Deeply nested code may perform poorly, is difficult to understand and can be difficult to test thoroughly.
 
 ## Non-compliant Code Example
-    
-    
+
     _if a _isnt _unset
     _then
       _for x _over a.fast_elements()
@@ -23,8 +23,7 @@ Deeply nested code may perform poorly, is difficult to understand and can be dif
     
 
 ## Compliant Code Example
-    
-    
+
     _if a _is _unset _then _return b _endif
     
     _for x _over a.fast_elements()
@@ -40,6 +39,7 @@ Deeply nested code may perform poorly, is difficult to understand and can be dif
       _endloop
     _endloop
     
+
 ## Options
 
 | Option | Default value | Description |

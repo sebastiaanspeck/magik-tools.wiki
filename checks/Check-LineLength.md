@@ -1,4 +1,6 @@
-Having to scroll horizontally makes it harder to get a quick overview and understanding of any piece of code.
+<!-- markdownlint-disable MD013 MD024 -->
+# `line-length` - Having to scroll horizontally makes it harder to get a quick overview and understanding of any piece of code
+
 ## Options
 
 | Option | Default value | Description |

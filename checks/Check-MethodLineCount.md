@@ -1,4 +1,6 @@
-Method/procedure is too long.
+<!-- markdownlint-disable MD013 MD024 -->
+# `method-line-count` - Method/procedure is too long
+
 ## Options
 
 | Option | Default value | Description |

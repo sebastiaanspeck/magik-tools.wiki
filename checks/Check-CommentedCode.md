@@ -1,4 +1,6 @@
-Commented code should be removed.
+<!-- markdownlint-disable MD013 MD024 -->
+# `commented-code` - Commented code should be removed
+
 ## Options
 
 | Option | Default value | Description |

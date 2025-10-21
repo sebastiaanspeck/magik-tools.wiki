@@ -1,9 +1,9 @@
-Import missing definition.
+<!-- markdownlint-disable MD013 MD024 -->
+# `import-missing-definition` - Import missing definition
 
 ## Non-compliant Code Example
-    
-    
-    _method examplar.method
+
+    _method exemplar.method
       _proc@nested_proc()
         _import missing_var
       _endproc

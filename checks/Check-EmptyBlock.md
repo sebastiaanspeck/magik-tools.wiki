@@ -1,8 +1,8 @@
-Block is empty and can be removed.
+<!-- markdownlint-disable MD013 MD024 -->
+# `empty-block` - Block is empty and can be removed
 
 ## Non-compliant Code Example
-    
-    
+
     _if a
     _then
       write(a)
@@ -12,8 +12,7 @@ Block is empty and can be removed.
     
 
 ## Compliant Code Example
-    
-    
+
     _if a
     _then
       write(a)

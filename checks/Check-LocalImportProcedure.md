@@ -1,8 +1,8 @@
-Possibly meant `_import` instead of `_local`.
+<!-- markdownlint-disable MD013 MD024 -->
+# `local-import-procedure` - Possibly meant `_import` instead of `_local`
 
 ## Non-compliant Code Example
-    
-    
+
     _method a.m()
       _local log_stream << !terminal!
       _proc@do_something()
@@ -13,8 +13,7 @@ Possibly meant `_import` instead of `_local`.
     
 
 ## Compliant Code Example
-    
-    
+
     _method a.m()
       _local log_stream << !terminal!
       _proc@do_something()

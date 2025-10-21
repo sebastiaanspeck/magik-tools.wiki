@@ -1,8 +1,8 @@
-Statements after a body-exit statement (`_return`, `>>`, `_leave`, `_continue`) are never executed.
+<!-- markdownlint-disable MD013 MD024 -->
+# `no-statement-after-body-exit` - Statements after a body-exit statement (`_return`, `>>`, `_leave`, `_continue`) are never executed
 
 ## Non-compliant Code Example
-    
-    
+
     _method a.b
       _return 10
       write(10)  # never executed

@@ -1,4 +1,6 @@
-Method/procedure contains too many variables.
+<!-- markdownlint-disable MD013 MD024 -->
+# `variable-count` - Method/procedure contains too many variables
+
 ## Options
 
 | Option | Default value | Description |

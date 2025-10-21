@@ -1,10 +1,11 @@
-Forbidden call.
+<!-- markdownlint-disable MD013 MD024 -->
+# `forbidden-call` - Forbidden call
 
 ## Non-compliant Code Example
-    
-    
+
     print(variable)
     
+
 ## Options
 
 | Option | Default value | Description |

@@ -1,12 +1,13 @@
-Warned call.
+<!-- markdownlint-disable MD013 MD024 -->
+# `warned-call` - Warned call
 
 ## Non-compliant Code Example
-    
-    
+
     write(variable)
     remex(:exemplar)
     remove_exemplar(:exemplar)
     
+
 ## Options
 
 | Option | Default value | Description |

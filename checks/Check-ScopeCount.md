@@ -1,4 +1,6 @@
-The number of variables in scope is too high.
+<!-- markdownlint-disable MD013 MD024 -->
+# `scope-count` - The number of variables in scope is too high
+
 ## Options
 
 | Option | Default value | Description |

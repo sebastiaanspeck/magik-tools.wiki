@@ -1,6 +1,8 @@
-Files should not contain too many metods.
+<!-- markdownlint-disable MD013 MD024 -->
+# `file-method-count` - Files should not contain too many methods
 
 Too many methods in a file is an indication that the unit is too complex. Consider breaking up the unit.
+
 ## Options
 
 | Option | Default value | Description |

@@ -1,8 +1,8 @@
-This if-statement can be simplified.
+<!-- markdownlint-disable MD013 MD024 -->
+# `simplify-if` - This if-statement can be simplified
 
 ## Non-compliant Code Example
-    
-    
+
     _if a
     _then
       ...
@@ -15,8 +15,7 @@ This if-statement can be simplified.
     
 
 ## Compliant Code Example
-    
-    
+
     _if a
     _then
       ...

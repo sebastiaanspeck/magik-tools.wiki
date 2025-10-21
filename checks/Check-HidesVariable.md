@@ -1,8 +1,8 @@
-Variable definition hides another variable with the same name.
+<!-- markdownlint-disable MD013 MD024 -->
+# `hides-variable` - Variable definition hides another variable with the same name
 
 ## Non-compliant Code Example
-    
-    
+
     _local x << 10
     _for i _over 1.upto(10)
     _loop

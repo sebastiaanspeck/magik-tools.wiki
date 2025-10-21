@@ -1,8 +1,8 @@
-Distance between a variable declaration and its first usage.
+<!-- markdownlint-disable MD013 MD024 -->
+# `variable-declaration-usage-distance` - Distance between a variable declaration and its first usage
 
 ## Non-compliant Code Example, max distance is 5
-    
-    
+
     _local a << 10
     do_something_unrelated()  # distance to a is 1
     do_something_unrelated()  # distance to a is 2
@@ -11,6 +11,7 @@ Distance between a variable declaration and its first usage.
     do_something_unrelated()  # distance to a is 5
     show(a)                   # distance to a is 6
     
+
 ## Options
 
 | Option | Default value | Description |

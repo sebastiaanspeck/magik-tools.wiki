@@ -1,15 +1,14 @@
-Invalid magik.
+<!-- markdownlint-disable MD013 MD024 -->
+# `syntax-error` - Invalid magik
 
 ## Non-compliant Code Example
-    
-    
+
     _block
     _endbloc
     
 
 ## Compliant Code Example
-    
-    
+
     _block
     _endblock
     

@@ -1,13 +1,14 @@
-XXX/TODO/FIXME comments should be resolved.
+<!-- markdownlint-disable MD013 MD024 -->
+# `todo-comment` - XXX/TODO/FIXME comments should be resolved
 
 ## Non-compliant Code Example
-    
-    
+
     _if a # TODO: add support for c
     _then
       _return b
     _endif
     
+
 ## Options
 
 | Option | Default value | Description |

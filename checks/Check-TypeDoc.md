@@ -1,10 +1,10 @@
-Method/procedure/slotted exemplar is missing documentation.
+<!-- markdownlint-disable MD013 MD024 -->
+# `type-doc` - Method/procedure/slotted exemplar is missing documentation
 
 For more information on how to write good TypeDoc, view the [Wiki](https://github.com/stevenlooman/magik-tools/wiki/Magik-typing).
 
 ## Non-compliant Code Example
-    
-    
+
     _method object.do_something(param1)
       ## This method does something.
       ## Then it returns _true.
@@ -13,8 +13,7 @@ For more information on how to write good TypeDoc, view the [Wiki](https://githu
     
 
 ## Compliant Code Example
-    
-    
+
     _method object.do_something(param1)
       ## This method does something.
       ## @param {sw:char16_vector} param1 This parameter is used to do domething.
@@ -24,8 +23,7 @@ For more information on how to write good TypeDoc, view the [Wiki](https://githu
     
 
 ## Non-compliant Code Example
-    
-    
+
     def_slotted_exemplar(
       :test_exemplar,
       {
@@ -34,8 +32,7 @@ For more information on how to write good TypeDoc, view the [Wiki](https://githu
     
 
 ## Compliant Code Example
-    
-    
+
     ## @slot {sw:rope} slot1 Slot 1.
     def_slotted_exemplar(
       :test_exemplar,
