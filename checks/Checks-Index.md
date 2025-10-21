@@ -1,6 +1,6 @@
 # Available checks
 
-## Magik Checks
+## Magik checks
 
 - **[commented-code](Check-CommentedCode)**
 - **[duplicate-method-in-file](Check-DuplicateMethodInFile)**
@@ -44,7 +44,7 @@
 - **[variable-naming](Check-VariableNaming)**
 - **[warned-call](Check-WarnedCall)**
 
-## Magik Typed Checks
+## Magik typed checks
 
 - **[assigned-type-does-not-match-slot-type](Check-AssignedTypeDoesNotMatchSlotType)**
 - **[compared-types-do-not-match](Check-ComparedTypesDoNotMatch)**
@@ -63,13 +63,13 @@
 - **[type-doc-type-exists](Check-TypeDocTypeExists)**
 - **[undefined-method-call-result](Check-UndefinedMethodCallResult)**
 
-## module.def Checks
+## module.def checks
 
 - **[module-def-missing-description](Check-ModuleDefMissingDescription)**
 - **[module-def-name-does-not-match-directory-name](Check-ModuleDefNameDoesNotMatchDirectoryName)**
 - **[module-def-syntax-error](Check-ModuleDefSyntaxError)**
 
-## product.def Checks
+## product.def checks
 
 - **[product-def-missing-description](Check-ProductDefMissingDescription)**
 - **[product-def-missing-title](Check-ProductDefMissingTitle)**
