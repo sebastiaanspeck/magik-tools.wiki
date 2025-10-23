@@ -7,7 +7,6 @@
     remex(:exemplar)
     remove_exemplar(:exemplar)
     
-## Options
 
 ## Options
 

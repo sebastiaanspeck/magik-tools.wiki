@@ -67,6 +67,7 @@
 
 - **[module-def-missing-description](Check-ModuleDefMissingDescription)**
 - **[module-def-name-does-not-match-directory-name](Check-ModuleDefNameDoesNotMatchDirectoryName)**
+- **[module-def-required-module-already-in-tests-modules](Check-ModuleDefRequiredModuleAlreadyInTestsModules)**
 - **[module-def-syntax-error](Check-ModuleDefSyntaxError)**
 
 ## product.def checks

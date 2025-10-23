@@ -32,7 +32,6 @@ If you have enabled checking the parameters as well, you should use all paramete
       print(message)
     _endmethod
     
-## Options
 
 ## Options
 

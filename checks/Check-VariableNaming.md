@@ -14,7 +14,6 @@
     _local index << 1
     _local total << 1
     
-## Options
 
 ## Options
 

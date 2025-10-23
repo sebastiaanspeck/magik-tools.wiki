@@ -2,7 +2,6 @@
 # `method-complexity` - The Cyclomatic Complexity of methods should not exceed a defined threshold
 
 Complex code may perform poorly and can be difficult to test thoroughly.
-## Options
 
 ## Options
 

@@ -5,7 +5,6 @@
 
     print(variable)
     
-## Options
 
 ## Options
 

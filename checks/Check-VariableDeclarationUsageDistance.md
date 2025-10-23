@@ -11,7 +11,6 @@
     do_something_unrelated()  # distance to a is 5
     show(a)                   # distance to a is 6
     
-## Options
 
 ## Options
 
